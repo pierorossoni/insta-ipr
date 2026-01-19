@@ -1,0 +1,5 @@
+{
+  "name": "Webhook Controller Pro",
+  "description": "A sophisticated dashboard to trigger and monitor n8n automation webhooks with real-time status feedback and sleek glassmorphism UI.",
+  "requestFramePermissions": []
+}
