@@ -6,7 +6,7 @@ import { StatusCard } from '../components/StatusCard';
 import { ActivityLog } from '../components/ActivityLog';
 import { GoogleGenAI } from "@google/genai";
 
-const WEBHOOK_URL = 'https://n8n.iprrossoni.com/webhook-test/instagramgemini3';
+const WEBHOOK_URL = 'https://n8nweb.iprrossoni.com/webhook/instagramgemini3';
 
 const WebhookView: React.FC = () => {
   const [status, setStatus] = useState<WebhookStatus>(WebhookStatus.IDLE);
